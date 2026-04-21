@@ -1,0 +1,108 @@
+/* CONTAINER */
+.servicos-container {
+    font-family: 'Poppins', sans-serif;
+    background: #f9fafb;
+}
+
+/* HEADER */
+.servicos-header {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    color: white;
+}
+
+.servicos-header h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.servicos-header p {
+    margin-top: 10px;
+    color: #cbd5f5;
+}
+
+/* GRID */
+.servicos-grid {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.servico-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #eee;
+    transition: 0.3s;
+    border-top: 4px solid var(--secondary);
+}
+
+.servico-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ICON */
+.servico-icon {
+    font-size: 35px;
+    color: #f59e0b;
+    margin-bottom: 10px;
+}
+
+/* TITLE */
+.servico-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* DESC */
+.servico-desc {
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 10px;
+}
+
+/* CTA */
+.servicos-cta {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px;
+    background: #0f172a;
+    color: white;
+    border-radius: 10px;
+}
+
+.servicos-cta-icon {
+    font-size: 40px;
+    color: #f59e0b;
+}
+
+.servicos-cta-text {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.servicos-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #f59e0b;
+    border-radius: 8px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.servicos-btn:hover {
+    background: #d97706;
+    transform: translateY(-2px);
+}

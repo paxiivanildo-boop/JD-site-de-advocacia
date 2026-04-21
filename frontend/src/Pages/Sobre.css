@@ -1,0 +1,144 @@
+/* CONTAINER */
+.about-container {
+    font-family: "Inter", sans-serif;
+    background: #f8fafc;
+}
+
+/* HERO */
+.about-hero {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    color: white;
+}
+
+.about-hero h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.about-hero p {
+    margin-top: 10px;
+    color: #cbd5f5;
+}
+
+/* HISTÓRIA */
+.about-history {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 4rem 2rem;
+    max-width: 1100px;
+    margin: auto;
+    align-items: center;
+}
+
+.about-text h2 {
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #475569;
+}
+
+.about-text ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-text li {
+    margin-bottom: 8px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* VALORES */
+.about-values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding: 3rem 2rem;
+    max-width: 100%;
+    margin: auto;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+}
+
+.value-card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.09);
+    text-align: center;
+}
+
+/* SERVIÇOS */
+.about-services {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 2rem auto;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    transition: 0.3s;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.09);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card i {
+    font-size: 1.5rem;
+    color: #0c5a75;
+    margin-bottom: 10px;
+}
+
+/* CTA */
+.about-cta {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    color: white;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 25px;
+    background: white;
+    color: #0c5a75;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .about-history {
+        grid-template-columns: 1fr;
+    }
+
+    .about-values {
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
